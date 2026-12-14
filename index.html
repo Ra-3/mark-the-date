@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#123d30">
+<title>Save to Calendar · Rahul &amp; Olisha</title>
+<meta property="og:title" content="Save to Calendar · Engagement of Rahul &amp; Olisha">
+<meta property="og:description" content="Saturday, 16 January 2027 · 6:30 pm onwards · The Ocean Pearl, Mangalore">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#123d30;color:#f4e7c8;font-family:Georgia,"Times New Roman",serif;display:flex;align-items:center;justify-content:center;padding:20px;-webkit-text-size-adjust:100%}
+main{width:100%;max-width:400px;text-align:center;border:1px solid rgba(244,184,43,.55);border-radius:6px;padding:34px 22px 28px}
+.k{margin:0;font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:#f4b82b}
+h1{margin:16px 0 0;font-weight:normal;font-size:30px;line-height:1.22}
+h1 small{display:block;font-size:17px;font-style:italic;opacity:.9;margin-bottom:4px}
+h1 i{color:#f4b82b;font-style:normal;padding:0 .12em}
+.d{margin:20px 0 0;font-size:18px;line-height:1.5}
+.v{margin:12px 0 0;font-size:15px;line-height:1.5;opacity:.86}
+.s{margin:26px 0 12px;font-size:14px;font-style:italic;opacity:.9;min-height:1.3em}
+.b{display:block;margin:12px auto 0;max-width:300px;padding:15px 12px;border-radius:30px;border:1px solid rgba(244,231,200,.7);color:#f4e7c8;text-decoration:none;font-size:15px;letter-spacing:.16em;text-transform:uppercase}
+.b span{display:block;margin-top:5px;font-size:11px;letter-spacing:.04em;text-transform:none;font-style:italic;opacity:.8}
+.b.p{background:#f2c14a;border-color:#f2c14a;color:#8f1818;font-weight:bold}
+.b.p span{opacity:.9}
+</style>
+</head>
+<body>
+<main>
+<p class="k">Save to Calendar</p>
+<h1><small>Engagement of</small>Rahul <i>&amp;</i> Olisha</h1>
+<p class="d">Saturday, 16 January 2027<br>6:30 pm onwards</p>
+<p class="v">Pacific Banquet Hall, The Ocean Pearl<br>Navabharat Circle, Kodialbail, Mangalore</p>
+<p class="s" id="s">Choose your calendar</p>
+<a class="b" id="apple" href="Engagement-Rahul-Olisha.ics">Apple Calendar<span>iPhone, iPad and Mac</span></a>
+<a class="b" id="google" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Engagement+of+Rahul+%26+Olisha&amp;dates=20270116T130000Z/20270116T170000Z&amp;location=The+Ocean+Pearl,+Kodialbail,+Mangalore&amp;details=Pacific+Banquet+Hall,+6:30+pm+onwards" rel="noopener noreferrer">Google Calendar<span>Android and everything else</span></a>
+</main>
+<script>
+(function () {
+  var ua = navigator.userAgent || "";
+  var apple = /iPhone|iPad|iPod|Macintosh/.test(ua);
+  var a = document.getElementById("apple"), g = document.getElementById("google"), s = document.getElementById("s");
+  var pick = apple ? a : g;
+  pick.className = "b p";
+  if (!apple) { a.parentNode.insertBefore(g, a); }
+  var choose = "Choose your calendar";
+  var again = false;
+  try { again = sessionStorage.getItem("sent") === "1"; sessionStorage.setItem("sent", "1"); } catch (e) {}
+  window.addEventListener("pageshow", function (e) { if (e.persisted) { s.textContent = choose; } });
+  if (again) { s.textContent = choose; return; }
+  s.textContent = apple ? "Opening Apple Calendar\u2026" : "Opening Google Calendar\u2026";
+  window.setTimeout(function () {
+    if (apple) { window.location.href = a.href; } else { window.location.replace(g.href); }
+  }, 300);
+  window.setTimeout(function () { s.textContent = "Nothing opened? Tap your calendar below."; }, 3500);
+})();
+</script>
+</body>
+</html>

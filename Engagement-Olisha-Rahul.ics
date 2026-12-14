@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Engagement Invitation//Engagement of Olisha and Rahul//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:engagement-20270116-or@save-the-date
+DTSTAMP:20261214T143000Z
+DTSTART:20270116T130000Z
+DTEND:20270116T170000Z
+SUMMARY:Engagement of Olisha & Rahul
+LOCATION:Pacific Banquet Hall\, The Ocean Pearl\, Navabharat Circle\, Kodia
+ lbail\, Mangalore 575003
+GEO:12.875204;74.840515
+DESCRIPTION:Engagement of Olisha Livia & Rahul Ashish.\n6:30 pm onwards at 
+ Pacific Banquet Hall\, The Ocean Pearl\, Mangalore.\nMap: https://maps.goo
+ gle.com/?cid=1157273262112719651
+URL:https://maps.google.com/?cid=1157273262112719651
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Tomorrow: Engagement of Olisha & Rahul (6:30 pm)
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 3 hours: Engagement of Olisha & Rahul (6:30 pm)
+TRIGGER:-PT3H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
